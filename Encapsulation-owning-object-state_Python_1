@@ -1,0 +1,12 @@
+#create pet class
+class Pet:
+    def __init__(self, name, happiness):
+        self.name = name
+        self._happiness = happiness
+
+    def get_happiness(self):
+        return self._happiness
+
+# ==== main program ====
+pet = Pet("Rex", 80)
+print(pet.get_happiness())
